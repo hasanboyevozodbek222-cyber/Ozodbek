@@ -1,0 +1,30 @@
+// Minecraft Forge Mod build file
+
+plugins {
+    id 'java'
+    id 'maven-publish'
+}
+
+group = 'com.ozodbek'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+    maven {
+        url = 'https://files.minecraftforge.net/maven'
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2854'
+}
+
+jar {
+    manifest {
+        attributes(
+            'Implementation-Title': project.name,
+            'Implementation-Version': project.version,
+            'Implementation-Provider': 'Forge'
+        )
+    }
+}
